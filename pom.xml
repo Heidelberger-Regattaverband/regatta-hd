@@ -6,6 +6,7 @@
     <groupId>de.ofterdinger.parents</groupId>
     <artifactId>build</artifactId>
     <version>0.1.8-SNAPSHOT</version>
+    <relativePath/>
   </parent>
 
   <groupId>de.regatta-hd</groupId>
@@ -297,8 +298,8 @@
       <snapshots>
         <enabled>true</enabled>
       </snapshots>
-      <id>ossrh</id>
-      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+      <id>central-snapshots</id>
+      <url>https://central.sonatype.com/repository/maven-snapshots/</url>
     </repository>
   </repositories>
 
