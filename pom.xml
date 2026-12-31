@@ -5,7 +5,7 @@
   <parent>
     <groupId>de.ofterdinger.parents</groupId>
     <artifactId>build</artifactId>
-    <version>0.1.7</version>
+    <version>0.1.8-SNAPSHOT</version>
   </parent>
 
   <groupId>de.regatta-hd</groupId>
@@ -41,9 +41,6 @@
 
   <properties>
     <maven.compiler.release>25</maven.compiler.release>
-
-    <!-- https://central.sonatype.com/artifact/org.apache.maven.plugins/maven-compiler-plugin -->
-    <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
 
     <!-- https://central.sonatype.com/artifact/org.openjfx/javafx-base -->
     <openjfx.version>27.0.1.1</openjfx.version>
